@@ -6,10 +6,10 @@ const port=3000
 
 
 app.get('/health',(req,res)=>{
-    res.json('ok')
+    res.json({"status":"ok"})
 })
 
 app.listen(port,()=>{
-    console.log('server running on port 3000')
+    console.log(`server running on port ${port}`)
 })
 
