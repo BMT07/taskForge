@@ -1,0 +1,15 @@
+const express=require('express')
+
+const app=express()
+
+const port=3000
+
+
+app.get('/health',(req,res)=>{
+    res.json('ok')
+})
+
+app.listen(port,()=>{
+    console.log('server running on port 3000')
+})
+
